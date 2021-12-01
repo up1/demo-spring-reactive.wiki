@@ -4,3 +4,4 @@
 * https://www.opsian.com/blog/performance-test-spring-boot-gatling/
 * https://josdem.io/techtalk/spring/spring_webflux_web_testing/
 * https://howtodoinjava.com/spring-webflux/webfluxtest-with-webtestclient/
+* https://www.baeldung.com/spring-mvc-async-vs-webflux
