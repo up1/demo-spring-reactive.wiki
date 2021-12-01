@@ -5,3 +5,4 @@
 * https://josdem.io/techtalk/spring/spring_webflux_web_testing/
 * https://howtodoinjava.com/spring-webflux/webfluxtest-with-webtestclient/
 * https://www.baeldung.com/spring-mvc-async-vs-webflux
+* https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
