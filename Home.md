@@ -7,3 +7,4 @@
 * https://www.baeldung.com/spring-mvc-async-vs-webflux
 * https://gist.github.com/staltz/868e7e9bc2a7b8c1f754
 * https://piotrminkowski.com/2020/03/30/a-deep-dive-into-spring-webflux-threading-model/
+* https://filipemunhoz.medium.com/api-performance-spring-mvc-vs-spring-webflux-vs-go-f97b62d2255a
